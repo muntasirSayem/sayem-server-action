@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Next.js Module 44",
+    "description": "Learn HeroUI components and Server Actions",
+    "completed": false,
+    "priority": "high",
+    "dueDate": "2026-12-15"
+  },
+  {
+    "id": 2,
+    "title": "Complete Next.js Module 45",
+    "description": "Learn advanced Next.js concepts",
+    "completed": false,
+    "priority": "medium",
+    "dueDate": "2026-12-16"
+  },
+  {
+    "id": 3,
+    "title": "Practice React",
+    "description": "Build a small task management application",
+    "completed": false,
+    "priority": "medium",
+    "dueDate": "2026-12-17"
+  },
+  {
+    "id": 4,
+    "title": "Submit Assignment",
+    "description": "Complete and submit the pending assignment",
+    "completed": false,
+    "priority": "high",
+    "dueDate": "2026-12-20"
+  },
+  {
+    "id": 5,
+    "title": "Revise Previous Modules",
+    "description": "Review previously completed Next.js modules",
+    "completed": true,
+    "priority": "low",
+    "dueDate": "2026-12-14"
+  }
+]
