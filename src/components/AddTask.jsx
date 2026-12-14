@@ -12,6 +12,7 @@ import {
   useOverlayState,
   Select,
   ListBox,
+  FieldError,
 } from "@heroui/react";
 
 export function AddTask({ createATask }) {
@@ -49,6 +50,14 @@ export function AddTask({ createATask }) {
                 >
                   {/* Title */}
                   <TextField
+                    isRequired
+                    minLength={8}
+                    maxLength={20}
+                    validate={(value) => {
+                      if (value.length < 8) {
+                        return "Title must be at least 8 characters.";
+                      }
+                    }}
                     className="w-full"
                     name="title"
                     type="text"
@@ -56,6 +65,7 @@ export function AddTask({ createATask }) {
                   >
                     <Label>Title</Label>
                     <Input placeholder="Enter your title" />
+                    <FieldError></FieldError>
                   </TextField>
 
                   {/* Description  */}
@@ -69,7 +79,11 @@ export function AddTask({ createATask }) {
                     <Input placeholder="Enter your description" />
                   </TextField>
                   {/* Priority */}
-                  <Select name="priority" className="w-full" placeholder="Select one">
+                  <Select
+                    name="priority"
+                    className="w-full"
+                    placeholder="Select one"
+                  >
                     <Label>State</Label>
                     <Select.Trigger>
                       <Select.Value />
